@@ -47,7 +47,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           working-directory: apps/api
           enable-cache: true
@@ -80,12 +80,12 @@ jobs:
 
       - uses: pnpm/action-setup@v6.1.1
 
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
           cache: pnpm
 
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           working-directory: apps/api
           enable-cache: true
